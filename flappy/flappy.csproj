@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="bird.png" />
+    <None Remove="NicePng_pipes-png_388476.png" />
+    <None Remove="rain.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="bird.png" />
+    <Resource Include="NicePng_pipes-png_388476.png" />
+    <Resource Include="rain.png" />
+  </ItemGroup>
+
+</Project>

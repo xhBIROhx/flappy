@@ -1,0 +1,109 @@
+﻿<Window x:Class="flappy.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:flappy"
+        mc:Ignorable="d"
+        Title="MainWindow" Width="800"
+		KeyDown="OnKeyDown" Focusable="True" ResizeMode="NoResize" Height="488">
+    <Canvas x:Name="GameCanvas" Width="800" Height="450" Background="#FF42B3E2">
+
+        <Rectangle x:Name="Bird"
+                   Width="30" Height="30" StrokeThickness="1"
+                   Canvas.Left="100" Canvas.Top="150">
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/bird.png"/>
+            </Rectangle.Fill>
+        </Rectangle>
+
+        <Rectangle x:Name="top_pipe_1" Width="50" Height="450" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" VerticalAlignment="Top"
+				   Canvas.Left="400" Canvas.Top="-150">
+            <Rectangle.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform ScaleY="-1"/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Rectangle.RenderTransform>
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/NicePng_pipes-png_388476.png" TileMode="None"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle x:Name="top_pipe_2" Width="50" Height="450" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" VerticalAlignment="Top"
+				   Canvas.Left="670" Canvas.Top="-400">
+            <Rectangle.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform ScaleY="-1"/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Rectangle.RenderTransform>
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/NicePng_pipes-png_388476.png" TileMode="None"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle x:Name="top_pipe_3" Width="50" Height="450" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" VerticalAlignment="Top"
+				   Canvas.Left="940" Canvas.Top="-233">
+            <Rectangle.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform ScaleY="-1"/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Rectangle.RenderTransform>
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/NicePng_pipes-png_388476.png" TileMode="None"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle x:Name="top_pipe_4" Width="50" Height="450" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Center" VerticalAlignment="Top"
+		   Canvas.Left="1210" Canvas.Top="-179">
+            <Rectangle.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform ScaleY="-1"/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Rectangle.RenderTransform>
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/NicePng_pipes-png_388476.png" TileMode="None"/>
+            </Rectangle.Fill>
+        </Rectangle>
+
+        <Rectangle x:Name="bot_pipe_1" Width="50" Height="450" RenderTransformOrigin="0.5,0.5" 
+				   Canvas.Left="400" Canvas.Top="400">
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/NicePng_pipes-png_388476.png" TileMode="None"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle x:Name="bot_pipe_2" Width="50" Height="450" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" VerticalAlignment="Top" 
+				   Canvas.Left="670" Canvas.Top="150">
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/NicePng_pipes-png_388476.png" TileMode="None"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle x:Name="bot_pipe_3" Width="50" Height="450" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" VerticalAlignment="Top"
+				   Canvas.Left="940" Canvas.Top="317">
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/NicePng_pipes-png_388476.png" TileMode="None"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle x:Name="bot_pipe_4" Width="50" Height="450" RenderTransformOrigin="0.5,0.5" HorizontalAlignment="Left" VerticalAlignment="Top"
+		   Canvas.Left="1210" Canvas.Top="371">
+            <Rectangle.Fill>
+                <ImageBrush ImageSource="/NicePng_pipes-png_388476.png" TileMode="None"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <TextBlock x:Name="txt" Text="Score: 0" FontSize="20" FontWeight="Bold"></TextBlock>
+        <Rectangle x:Name="rain_overlay" Height="450" Width="800" Opacity="0.5" Visibility="Hidden">
+            <Rectangle.Fill>
+                <ImageBrush Stretch="Fill" ImageSource="/rain.png"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle x:Name="fog_overlay" Fill="White" Height="450" Width="800" Opacity="0.7" Visibility="Hidden"/>
+    </Canvas>
+</Window>
